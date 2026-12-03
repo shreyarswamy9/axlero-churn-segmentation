@@ -59,7 +59,7 @@ models/            trained churn model (created when you run training)
 
 ## Results
 
-**Data.** 1,067,371 rows from Dec 2009 to Dec 2011. After removing 34,335 duplicates (3.2%) and flagging cancellations, guest orders and non-product rows, 1,003,443 valid sales remain from 5,852 identified customers, worth about £19.0 million.
+**Data.** 1,067,371 rows from Dec 2009 to Dec 2011. After removing 34,335 duplicates (3.2%) and flagging cancellations, guest orders and non-product rows, 1,003,443 valid sales remain, worth about £19.0 million. Of these, 776,596 come from 5,852 identified customers (£16.4 million) and feed the segmentation and churn model.
 
 **Segments (K-Means, k = 4, chosen with elbow and silhouette).**
 
