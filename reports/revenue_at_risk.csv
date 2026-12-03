@@ -1,0 +1,12 @@
+segment,risk_level,customers,past_revenue_gbp
+At Risk,Low,289,821500.0
+At Risk,Medium,987,1621158.0
+At Risk,High,178,221423.0
+Champions,Low,1179,12075396.0
+Champions,Medium,9,43399.0
+Lost / Hibernating,Low,1,62.0
+Lost / Hibernating,Medium,236,84286.0
+Lost / Hibernating,High,1726,533201.0
+Promising,Low,647,678813.0
+Promising,Medium,589,360331.0
+Promising,High,11,4926.0

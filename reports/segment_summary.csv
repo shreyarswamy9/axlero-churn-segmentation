@@ -1,0 +1,5 @@
+segment,customers,median_recency_days,median_orders,median_spend_gbp,total_revenue_gbp,customer_share_pct,revenue_share_pct
+Champions,1188,17.0,13.0,4879.2,12118794.7,20.3,73.7
+At Risk,1454,185.0,4.0,1441.7,2664082.1,24.8,16.2
+Promising,1247,24.0,3.0,720.9,1044070.2,21.3,6.3
+Lost / Hibernating,1963,401.0,1.0,273.3,617548.8,33.5,3.8
