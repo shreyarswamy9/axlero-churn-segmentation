@@ -2,7 +2,7 @@
 
 **The problem.** A UK online gift retailer sells mostly to wholesale buyers. It cannot tell which customers drive revenue or which are about to stop buying, so retention spend is not targeted.
 
-**Data.** 1,067,371 transactions from Dec 2009 to Dec 2011 (UCI Online Retail II). After cleaning, 1,003,443 valid sales from 5,852 identified customers, worth about £19.0 million.
+**Data.** 1,067,371 transactions from Dec 2009 to Dec 2011 (UCI Online Retail II). After cleaning, 1,003,443 valid sales worth about £19.0 million; 776,596 of them come from 5,852 identified customers (£16.4 million).
 
 **Segments found.** K-Means on log-scaled RFM gives 4 groups:
 
