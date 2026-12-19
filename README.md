@@ -76,12 +76,9 @@ models/            trained churn model (created when you run training)
 
 ## Dashboard
 
-<<<<<<< HEAD
 _To be completed._
 
 ## Live Interactive Dashboard
 - **Tableau Public:** [Axlero Retail Customer Segmentation & Churn Dashboard](https://public.tableau.com/app/profile/navodita.singh/viz/page1_overview_png/1_ExecutiveOverview)
 
-=======
 A 3-page Tableau Public dashboard (overview, segments, churn action list) is in progress. Layout: `reports/figures/dashboard_sketch.png`; notes: `reports/dashboard_notes.md`.
->>>>>>> origin/main
