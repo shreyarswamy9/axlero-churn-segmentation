@@ -1,0 +1,27 @@
+{
+  "cutoff_date": "2011-09-10",
+  "churn_window_days": 90,
+  "customers_in_training_table": 5256,
+  "churn_rate": 0.5645,
+  "test_roc_auc": {
+    "Logistic Regression": 0.8014,
+    "Random Forest": 0.7847,
+    "Gradient Boosting": 0.797
+  },
+  "best_model": "Logistic Regression",
+  "best_model_churn_class": {
+    "precision": 0.78,
+    "recall": 0.733,
+    "f1-score": 0.756
+  },
+  "top_features": {
+    "monetary": 0.8346,
+    "tenure_days": 0.3365,
+    "avg_order_value": 0.3062,
+    "unique_products": 0.3046,
+    "recency": 0.2774,
+    "orders_last_90d": 0.2402,
+    "frequency": 0.1362,
+    "spend_last_90d": 0.0514
+  }
+}
