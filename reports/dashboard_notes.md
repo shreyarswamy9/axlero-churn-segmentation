@@ -18,3 +18,7 @@
 - **Raw Dataset**: 1,067,371 transaction rows across 53,628 invoices (Dec 2009 – Dec 2011).
 - **Clean Customer Base**: 5,878 identified customers after removing 243,007 guest rows and 19,494 cancelled invoices.
 - **Geographic Concentration**: United Kingdom leads with 36,535 orders across 5,350 customers (£17.87M revenue), followed by EIRE (£664K), Netherlands (£554K), Germany (£431K), and France (£357K).
+
+## Published Tableau Public Workbook
+- **Live Dashboard:** [Axlero Retail Customer Segmentation & Churn Dashboard](https://public.tableau.com/app/profile/navodita.singh/viz/page1_overview_png/1_ExecutiveOverview)
+
