@@ -27,3 +27,7 @@ _To be completed._
 ## Dashboard
 
 _To be completed._
+
+## Live Interactive Dashboard
+- **Tableau Public:** [Axlero Retail Customer Segmentation & Churn Dashboard](https://public.tableau.com/app/profile/navodita.singh/viz/page1_overview_png/1_ExecutiveOverview)
+
